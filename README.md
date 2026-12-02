@@ -123,11 +123,11 @@ Desarrollador de software con **más de 2 años de experiencia** construyendo so
 <!-- RECENT_REPOS:START -->
 | Repositorio | Descripción | Stack | Stars | Actualizado |
 | :--- | :--- | :---: | :---: | :--- |
-| [**anthony-portfolio**](https://github.com/AnthonyPilatasig/anthony-portfolio) | — | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20"/> | ⭐ 1 | Hace 5 horas |
-| [**mentorias-programacion**](https://github.com/AnthonyPilatasig/mentorias-programacion) | Sitio web responsivo y accesible para mentorias de programacion en linea | <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="20"/> | ⭐ 0 | Hace 1 día |
+| [**anthony-portfolio**](https://github.com/AnthonyPilatasig/anthony-portfolio) | — | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" height="20"/> | ⭐ 1 | Hace 21 horas |
+| [**mentorias-programacion**](https://github.com/AnthonyPilatasig/mentorias-programacion) | Sitio web responsivo y accesible para mentorias de programacion en linea | <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="20"/> | ⭐ 0 | Hace 2 días |
 | [**DebtManager**](https://github.com/AnthonyPilatasig/DebtManager) | — | <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="20"/> | ⭐ 0 | Hace 4 meses |
 | [**RPG_Journey**](https://github.com/AnthonyPilatasig/RPG_Journey) | — | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="20"/> | ⭐ 0 | Hace 5 meses |
-| [**net8-education-microservices**](https://github.com/AnthonyPilatasig/net8-education-microservices) | Arquitectura de microservicios con .NET 8 para educación. Patrones avanzados: CQRS... | <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="20"/> | ⭐ 0 | Hace 5 meses |
+| [**net8-education-microservices**](https://github.com/AnthonyPilatasig/net8-education-microservices) | Arquitectura de microservicios con .NET 8 para educación. Patrones avanzados: CQRS... | <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" height="20"/> | ⭐ 0 | Hace 6 meses |
 | [**Sistema_Optimazacion_Inventario_Algoritmos-y-Estructura-de-Datos-**](https://github.com/AnthonyPilatasig/Sistema_Optimazacion_Inventario_Algoritmos-y-Estructura-de-Datos-) | Sistema de optimización de inventarios mediante programación dinámica. Implementa ... | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="20"/> | ⭐ 0 | Hace 6 meses |
 <!-- RECENT_REPOS:END -->
 
@@ -136,8 +136,12 @@ Desarrollador de software con **más de 2 años de experiencia** construyendo so
 ### ⚡ Actividad Reciente
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔀 PR #33 (merged) en [`banco_chillo`](https://github.com/Odman-Arauz/banco_chillo): [Pull Request en banco_chillo](https://github.com/Odman-Arauz/banco_chillo)
-- 🔀 PR #31 (merged) en [`banco_chillo`](https://github.com/Odman-Arauz/banco_chillo): [Pull Request en banco_chillo](https://github.com/Odman-Arauz/banco_chillo)
+- 🔀 PR #42 (merged) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
+- 🔀 PR #38 (merged) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
+- 🔀 PR #37 (merged) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
+- 🔀 PR #33 (closed) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
+- 🔀 PR #35 (closed) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
+- 🔀 PR #36 (merged) en [`anthony-portfolio`](https://github.com/AnthonyPilatasig/anthony-portfolio): [Pull Request en anthony-portfolio](https://github.com/AnthonyPilatasig/anthony-portfolio)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
